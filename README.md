@@ -51,9 +51,6 @@ The main purpose of this project is to understand booking trends, revenue, train
 3. https://public.tableau.com/app/profile/mousumi.dey4149/viz/RailOneTrainBookingDashboard/TrainPerformance?publish=yes
 4. https://public.tableau.com/app/profile/mousumi.dey4149/viz/RailOneTrainBookingDashboard/CustomerAnalysis?publish=yes
 
-⚠️ Note
-
-This project uses simulated practice data. It is not official railway data.
 
 👩‍💻 Created By
 
